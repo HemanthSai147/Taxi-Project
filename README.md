@@ -28,6 +28,10 @@ India's full-stack taxi booking platform built with **Java 21 + Spring Boot 3.5*
 - Maven 3.9+
 
 ---
+<img width="1440" height="1240" alt="image" src="https://github.com/user-attachments/assets/bf9e7db6-9ec3-492f-87ae-ea570235a6c8" />
+
+
+
 
 ## 📊 Indian Fare Logic
 
